@@ -44,6 +44,8 @@ public:
 	int num_verts() const { return (int)points.size(); }
 	int num_edges() const { return (int)edges.size(); }
 	int num_faces() const { return (int)faces.size(); }
+	Eigen::Vector3i get_face(int i) const { return faces[i].verts; }
+	const Eigen::Vector3d& get_vertex(int i) const { return points[i]; }
 
 	// point-mesh distance query
 	void p2m(const Eigen::Vector3d& p, P2M_Result& res) const;

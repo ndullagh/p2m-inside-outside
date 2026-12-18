@@ -2,6 +2,7 @@
 #include <map>
 #include <queue>
 #include <algorithm>
+#include <cfloat>
 #include "Model.h"
 #include "tbb/parallel_for.h"
 #include "tbb/blocked_range.h"
